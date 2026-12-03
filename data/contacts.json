@@ -1,0 +1,229 @@
+{
+  "verifiedDate": "2026-12-02",
+  "issues": [
+    {
+      "id": "gate_closed",
+      "title": {
+        "en": "Gate did not open",
+        "mr": "दरवाजा उघडला नाही",
+        "hi": "गेट नहीं खुला"
+      },
+      "steps": {
+        "en": [
+          "Step aside so other riders can pass. Do not squeeze through the gate.",
+          "Try once more: hold your QR code steady under the scanner or tap your card gently.",
+          "If it still fails, go to the Station Customer Care / Help Point with your ticket.",
+          "Note your station name, time, and transaction ID."
+        ],
+        "mr": [
+          "इतर प्रवाशांना जाण्यासाठी बाजूला व्हा. दरवाज्यातून बळजबरीने जाऊ नका.",
+          "पुन्हा एकदा प्रयत्न करा: QR कोड स्कॅनरखाली स्थिर धरा किंवा कार्ड हलकेच टॅप करा.",
+          "तरीही न उघडल्यास, तिकिटासह स्टेशन ग्राहक सेवा / मदत केंद्रावर जा.",
+          "स्टेशनचे नाव, वेळ आणि व्यवहार आयडी (Transaction ID) नोंदवून ठेवा."
+        ],
+        "hi": [
+          "अन्य यात्रियों को जाने देने के लिए एक तरफ हट जाएं। गेट से जबरदस्ती न निकलें।",
+          "एक बार फिर कोशिश करें: QR कोड को स्कैनर के नीचे स्थिर रखें या कार्ड धीरे से टैप करें।",
+          "अगर फिर भी न खुले, तो अपने टिकट के साथ स्टेशन कस्टमर केयर / हेल्प पॉइंट पर जाएं।",
+          "स्टेशन का नाम, समय और ट्रांजैक्शन आईडी नोट कर लें।"
+        ]
+      },
+      "whereToGo": {
+        "en": "Station Customer Care counter near the concourse ticket gates (ask station staff if not visible).",
+        "mr": "कॉन्कोर्स तिकीट गेटजवळील स्टेशन ग्राहक सेवा केंद्र (न दिसल्यास स्टेशन कर्मचाऱ्यांना विचारा).",
+        "hi": "कॉनकोर्स टिकट गेट के पास स्टेशन कस्टमर केयर काउंटर (न दिखने पर स्टेशन स्टाफ से पूछें)।"
+      },
+      "messageTemplate": {
+        "en": "Hello, my ticket gate did not open at {station} around {time}. Transaction ID: {txId}. Please assist.",
+        "mr": "नमस्कार, {station} स्टेशनवर सुमारे {time} वाजता माझा तिकीट गेट उघडला नाही. व्यवहार आयडी: {txId}. कृपया मदत करा.",
+        "hi": "नमस्ते, {station} स्टेशन पर लगभग {time} बजे मेरा टिकट गेट नहीं खुला। ट्रांजैक्शन आईडी: {txId}। कृपया मदद करें।"
+      }
+    },
+    {
+      "id": "qr_failed",
+      "title": {
+        "en": "QR ticket failed",
+        "mr": "QR तिकीट स्कॅन होत नाही",
+        "hi": "QR टिकट काम नहीं कर रहा"
+      },
+      "steps": {
+        "en": [
+          "Increase your phone screen brightness to full.",
+          "Zoom the QR code cleanly inside the scanner glass without tilting.",
+          "Go to the Station Customer Care counter with your booking confirmation.",
+          "Keep your station, time, and ticket ID ready."
+        ],
+        "mr": [
+          "तुमच्या फोनच्या स्क्रीनची चमक (Brightness) पूर्ण करा.",
+          "QR कोड न वाकवता स्कॅनरच्या काचेवर नीट धरा.",
+          "बुकिंग तपशिलासह स्टेशन ग्राहक सेवा केंद्रावर जा.",
+          "स्टेशन, वेळ आणि तिकीट आयडी तयार ठेवा."
+        ],
+        "hi": [
+          "अपने फोन की स्क्रीन की ब्राइटनेस पूरी बढ़ाएं।",
+          "QR कोड को बिना झुकाए स्कैनर के कांच पर ठीक से दिखाएं।",
+          "अपनी बुकिंग जानकारी के साथ स्टेशन कस्टमर केयर काउंटर पर जाएं।",
+          "स्टेशन, समय और टिकट आईडी तैयार रखें।"
+        ]
+      },
+      "whereToGo": {
+        "en": "Customer Care counter inside the station concourse.",
+        "mr": "स्टेशन कॉन्कोर्समधील ग्राहक सेवा केंद्र.",
+        "hi": "स्टेशन कॉनकोर्स के अंदर कस्टमर केयर काउंटर।"
+      },
+      "messageTemplate": {
+        "en": "Hello, my QR ticket failed to scan at {station} at {time}. Ticket/Transaction ID: {txId}. Please help.",
+        "mr": "नमस्कार, {station} स्टेशनवर {time} वाजता माझे QR तिकीट स्कॅन झाले नाही. तिकीट आयडी: {txId}. कृपया मदत करा.",
+        "hi": "नमस्ते, {station} स्टेशन पर {time} बजे मेरा QR टिकट स्कैन नहीं हुआ। टिकट आईडी: {txId}। कृपया मदद करें।"
+      }
+    },
+    {
+      "id": "card_failed",
+      "title": {
+        "en": "Metro card / NCMC failed",
+        "mr": "मेट्रो कार्ड चालत नाही",
+        "hi": "मेट्रो कार्ड काम नहीं कर रहा"
+      },
+      "steps": {
+        "en": [
+          "Check if your card balance is sufficient at the ticket reader or counter.",
+          "Keep the card flat on the reader for 2 seconds without moving.",
+          "Visit Customer Care to check if the card was left 'un-tapped' from a previous trip.",
+          "Ask station staff before buying a duplicate paper ticket."
+        ],
+        "mr": [
+          "तिकीट वाचक यंत्रावर किंवा खिडकीवर कार्डातील शिल्लक रक्कम तपासा.",
+          "कार्ड २ सेकंद न हलवता रीडरवर सपाट ठेवा.",
+          "मागील प्रवासात कार्ड टॅप करणे राहून गेले का हे पाहण्यासाठी ग्राहक सेवा केंद्रात जा.",
+          "दुसरे तिकीट काढण्यापूर्वी स्टेशन कर्मचाऱ्यांना विचारा."
+        ],
+        "hi": [
+          "टिकट रीडर या काउंटर पर अपने कार्ड का बैलेंस जांचें।",
+          "कार्ड को बिना हिलाए 2 सेकंड के लिए रीडर पर सीधा रखें।",
+          "यह जांचने के लिए कस्टमर केयर पर जाएं कि पिछली यात्रा का टैप अधूरा तो नहीं रह गया।",
+          "दूसरा टिकट खरीदने से पहले स्टेशन स्टाफ से पूछें।"
+        ]
+      },
+      "whereToGo": {
+        "en": "Ticket Counter or Customer Care desk at the station.",
+        "mr": "स्टेशनवरील तिकीट खिडकी किंवा ग्राहक सेवा केंद्र.",
+        "hi": "स्टेशन पर टिकट काउंटर या कस्टमर केयर डेस्क।"
+      },
+      "messageTemplate": {
+        "en": "Hello, my Metro/NCMC card failed at {station} at {time}. Reference/Card note: {txId}. Please guide me.",
+        "mr": "नमस्कार, {station} स्टेशनवर {time} वाजता माझे मेट्रो कार्ड चालले नाही. तपशील: {txId}. कृपया मार्गदर्शन करा.",
+        "hi": "नमस्ते, {station} स्टेशन पर {time} बजे मेरा मेट्रो कार्ड काम नहीं कर रहा है। विवरण: {txId}। कृपया मार्गदर्शन करें।"
+      }
+    },
+    {
+      "id": "lift_not_working",
+      "title": {
+        "en": "Lift or accessibility help",
+        "mr": "लिफ्ट बंद आहे / चढण्यासाठी मदत",
+        "hi": "लिफ्ट बंद है / चढ़ने में मदद"
+      },
+      "steps": {
+        "en": [
+          "Approach the nearest security guard at the station entrance or ticket gate.",
+          "Ask for an alternative lift or staff assistance for senior citizens or wheelchairs.",
+          "If stuck inside a lift, press the emergency button inside the lift cabin immediately."
+        ],
+        "mr": [
+          "स्टेशन प्रवेशद्वारावरील किंवा तिकीट गेटवरील जवळच्या सुरक्षा रक्षकाशी संपर्क साधा.",
+          "ज्येष्ठ नागरिक किंवा व्हीलचेअरसाठी पर्यायी लिफ्ट किंवा कर्मचाऱ्यांची मदत मागा.",
+          "लिफ्टमध्ये अडकल्यास, लिफ्टमधील आपत्कालीन बटण त्वरित दाबा."
+        ],
+        "hi": [
+          "स्टेशन प्रवेश द्वार या टिकट गेट पर मौजूद सुरक्षा गार्ड से संपर्क करें।",
+          "वरिष्ठ नागरिकों या व्हीलचेयर के लिए वैकल्पिक लिफ्ट या स्टाफ की मदद मांगें।",
+          "यदि लिफ्ट में फंस जाएं, तो तुरंत लिफ्ट के अंदर लगा इमरजेंसी बटन दबाएं।"
+        ]
+      },
+      "whereToGo": {
+        "en": "Entrance security guard or Station Controller office.",
+        "mr": "प्रवेशद्वारावरील सुरक्षा रक्षक किंवा स्टेशन नियंत्रक कार्यालय.",
+        "hi": "प्रवेश द्वार सुरक्षा गार्ड या स्टेशन कंट्रोलर कार्यालय।"
+      },
+      "messageTemplate": {
+        "en": "Hello, I need lift or boarding assistance at {station} around {time}. Details: {txId}.",
+        "mr": "नमस्कार, मला {station} स्टेशनवर {time} वाजता लिफ्ट किंवा चढण्यासाठी मदत हवी आहे. तपशील: {txId}.",
+        "hi": "नमस्ते, मुझे {station} स्टेशन पर {time} बजे लिफ्ट या चढ़ने में सहायता चाहिए। विवरण: {txId}।"
+      }
+    },
+    {
+      "id": "lost_item",
+      "title": {
+        "en": "Lost an item",
+        "mr": "वस्तू हरवली आहे",
+        "hi": "सामान खो गया है"
+      },
+      "steps": {
+        "en": [
+          "Tell station staff at the nearest station immediately with your train direction and time.",
+          "Describe the item, coach position (if known), and station where you last saw it.",
+          "Contact the Pune Metro helpline listed below to log a Lost & Found check."
+        ],
+        "mr": [
+          "गाडीची दिशा आणि वेळेसह जवळच्या स्टेशनवरील कर्मचाऱ्यांना त्वरित कळवा.",
+          "वस्तूचे वर्णन, डब्याची जागा (माहित असल्यास) आणि शेवटी पाहिलेले स्टेशन सांगा.",
+          "हरवलेल्या वस्तूच्या नोंदीसाठी खालील पुणे मेट्रो हेल्पलाइनवर संपर्क साधा."
+        ],
+        "hi": [
+          "ट्रेन की दिशा और समय के साथ तुरंत नजदीकी स्टेशन स्टाफ को सूचित करें।",
+          "सामान का विवरण, कोच की स्थिति (यदि ज्ञात हो) और अंतिम देखा गया स्टेशन बताएं।",
+          "लॉस्ट एंड फाउंड जांच दर्ज करने के लिए नीचे दी गई पुणे मेट्रो हेल्पलाइन पर संपर्क करें।"
+        ]
+      },
+      "whereToGo": {
+        "en": "Station Customer Care / Station Controller room.",
+        "mr": "स्टेशन ग्राहक सेवा / स्टेशन नियंत्रक कक्ष.",
+        "hi": "स्टेशन कस्टमर केयर / स्टेशन कंट्रोलर रूम।"
+      },
+      "messageTemplate": {
+        "en": "Hello, I lost an item near {station} around {time}. Item/Ref details: {txId}. Please help.",
+        "mr": "नमस्कार, {station} जवळ {time} वाजता माझी वस्तू हरवली आहे. तपशील: {txId}. कृपया मदत करा.",
+        "hi": "नमस्ते, {station} के पास {time} बजे मेरा सामान खो गया है। विवरण: {txId}। कृपया मदद करें।"
+      }
+    }
+  ],
+  "contacts": [
+    {
+      "name": {
+        "en": "Station Customer Care Counter",
+        "mr": "स्टेशन ग्राहक सेवा केंद्र",
+        "hi": "स्टेशन कस्टमर केयर काउंटर"
+      },
+      "type": "in_person",
+      "detail": {
+        "en": "At concourse ticket gates (ask station staff)",
+        "mr": "कॉन्कोर्स तिकीट गेटजवळ (स्टेशन कर्मचाऱ्यांना विचारा)",
+        "hi": "कॉनकोर्स टिकट गेट के पास (स्टेशन स्टाफ से पूछें)"
+      },
+      "verifiedDate": "2026-12-02"
+    },
+    {
+      "name": {
+        "en": "Pune Metro Helpline (Lines 1 & 2 / Maha Metro)",
+        "mr": "पुणे मेट्रो हेल्पलाइन (महा मेट्रो)",
+        "hi": "पुणे मेट्रो हेल्पलाइन (महा मेट्रो)"
+      },
+      "type": "phone",
+      "value": "1800 270 5501",
+      "tel": "18002705501",
+      "verify": true,
+      "verifiedDate": "2026-12-02"
+    },
+    {
+      "name": {
+        "en": "WhatsApp E-Ticket Support",
+        "mr": "व्हॉट्सअ‍ॅप ई-तिकीट मदत",
+        "hi": "व्हाट्सएप ई-टिकट सहायता"
+      },
+      "type": "whatsapp",
+      "value": "9420 101 990",
+      "tel": "9420101990",
+      "verify": true,
+      "verifiedDate": "2026-12-02"
+    }
+  ]
+}

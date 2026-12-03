@@ -1,0 +1,6 @@
+{
+  "name": "Pune Metro Saathi",
+  "description": "Mobile-first Pune Metro navigation guide with step-by-step directions, Civil Court interchange help, station-board photo reader, and senior-friendly voice assistance in English, Marathi, and Hindi.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

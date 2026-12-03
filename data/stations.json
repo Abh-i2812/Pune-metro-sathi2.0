@@ -1,0 +1,3180 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "verifiedDate": "2026-12-02",
+    "source": "Pune Metro Official System Map & Maha Metro Station Pages",
+    "note": "Items marked [verify] require on-site station confirmation. Never invent platforms or exits; display 'Ask station staff.' when unverified."
+  },
+  "lines": [
+    {
+      "id": "Pink",
+      "name": {
+        "en": "Pink Line (Line 3)",
+        "mr": "पिंक लाईन (लाईन ३)",
+        "hi": "पिंक लाइन (लाइन 3)"
+      },
+      "color": "#D91E75",
+      "textColor": "#FFFFFF",
+      "note": {
+        "en": "Maan to District Court (shown in pink per Line 3 event colour)",
+        "mr": "माण ते जिल्हा न्यायालय (इव्हेंट रंगानुसार गुलाबी)",
+        "hi": "माण से जिला न्यायालय (इवेंट रंग के अनुसार गुलाबी)"
+      },
+      "avgMinutesPerStop": 2.2
+    },
+    {
+      "id": "Purple",
+      "name": {
+        "en": "Purple Line (Line 1)",
+        "mr": "पर्पल लाईन (लाईन १)",
+        "hi": "पर्पल लाइन (लाइन 1)"
+      },
+      "color": "#7B2D8E",
+      "textColor": "#FFFFFF",
+      "note": {
+        "en": "PCMC to Swargate",
+        "mr": "पीसीएमसी ते स्वारगेट",
+        "hi": "पीसीएमसी से स्वारगेट"
+      },
+      "avgMinutesPerStop": 2.3
+    },
+    {
+      "id": "Aqua",
+      "name": {
+        "en": "Aqua Line (Line 2)",
+        "mr": "अ‍ॅक्वा लाईन (लाईन २)",
+        "hi": "एक्वा लाइन (लाइन 2)"
+      },
+      "color": "#0086BF",
+      "textColor": "#FFFFFF",
+      "note": {
+        "en": "Vanaz to Ramwadi",
+        "mr": "वनाज ते रामवाडी",
+        "hi": "वनाज से रामवाडी"
+      },
+      "avgMinutesPerStop": 2.3
+    }
+  ],
+  "stations": [
+    {
+      "id": "maan",
+      "name": {
+        "en": "Maan (Megapolis Circle)",
+        "mr": "माण",
+        "hi": "माण (मेगापोलिस सर्कल)"
+      },
+      "aliases": [
+        "Megapolis Circle",
+        "Maan Terminal",
+        "Maan"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 1
+      },
+      "isTerminal": true,
+      "isEventStop": true,
+      "level": "elevated",
+      "address": "Maan Terminal, Hinjawadi Phase 3 / Megapolis Circle, Pune [verify exact street]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Megapolis Circle",
+            "Maan Terminal"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5875,
+        "lng": 73.7025
+      }
+    },
+    {
+      "id": "maan-midc-circle-phase-2",
+      "name": {
+        "en": "Maan - MIDC Circle, Phase II",
+        "mr": "माण एमआयडीसी सर्कल, फेज - २",
+        "hi": "माण - एमआईडीसी सर्कल, फेज 2"
+      },
+      "aliases": [
+        "MIDC Circle Phase 2"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 2
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "MIDC Circle Phase II"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5912,
+        "lng": 73.7115
+      }
+    },
+    {
+      "id": "maan-bus-depot",
+      "name": {
+        "en": "Maan Bus Depot",
+        "mr": "माण - बस डेपो",
+        "hi": "माण बस डिपो"
+      },
+      "aliases": [
+        "Bus Depot Maan"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 3
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Maan Bus Depot"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5935,
+        "lng": 73.7195
+      }
+    },
+    {
+      "id": "hinjawadi-phase-2-circle-2",
+      "name": {
+        "en": "Hinjawadi Phase - II Circle - II",
+        "mr": "हिंजवडी फेज - २, सर्कल - २",
+        "hi": "हिंजवडी फेज - 2, सर्कल - 2"
+      },
+      "aliases": [
+        "Hinjewadi Phase 2 Circle 2"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 4
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Hinjawadi Phase II"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5948,
+        "lng": 73.7265
+      }
+    },
+    {
+      "id": "hinjawadi-phase-2-circle-1",
+      "name": {
+        "en": "Hinjawadi Phase - II Circle - I",
+        "mr": "हिंजवडी फेज - २, सर्कल - १",
+        "hi": "हिंजवडी फेज - 2, सर्कल - 1"
+      },
+      "aliases": [
+        "Hinjewadi Phase 2 Circle 1"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 5
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Hinjawadi Phase II Circle I"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.596,
+        "lng": 73.733
+      }
+    },
+    {
+      "id": "padmabhushan-chowk",
+      "name": {
+        "en": "Padmabhushan Chowk",
+        "mr": "पद्मभूषण चौक",
+        "hi": "पद्मभूषण चौक"
+      },
+      "aliases": [
+        "Wipro Circle",
+        "Padmabhushan"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 6
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Padmabhushan Chowk"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5945,
+        "lng": 73.741
+      }
+    },
+    {
+      "id": "hinjawadi-phase-1",
+      "name": {
+        "en": "Hinjawadi Phase - I",
+        "mr": "हिंजवडी फेज - १",
+        "hi": "हिंजवडी फेज - 1"
+      },
+      "aliases": [
+        "Hinjewadi Phase 1"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 7
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Hinjawadi Phase I"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.593,
+        "lng": 73.7475
+      }
+    },
+    {
+      "id": "shree-shiv-chhatrapati-shivaji-maharaj-chowk",
+      "name": {
+        "en": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk, Hinjawadi",
+        "mr": "श्री शिवछत्रपती शिवाजी महाराज चौक, हिंजवडी",
+        "hi": "श्री शिवछत्रपति शिवाजी महाराज चौक, हिंजवडी"
+      },
+      "aliases": [
+        "Shivaji Chowk Hinjawadi",
+        "Hinjawadi Chowk"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 8
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Hinjawadi Chowk"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.592,
+        "lng": 73.7535
+      }
+    },
+    {
+      "id": "wakad-chowk",
+      "name": {
+        "en": "Wakad Chowk",
+        "mr": "वाकड चौक",
+        "hi": "वाकड चौक"
+      },
+      "aliases": [
+        "Wakad"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 9
+      },
+      "isEventStop": true,
+      "level": "elevated",
+      "address": "Wakad Chowk, Pune-Bengaluru Highway Junction [verify exact street]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Wakad Chowk",
+            "Hinjawadi Bridge"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5915,
+        "lng": 73.7615
+      }
+    },
+    {
+      "id": "balewadi-stadium",
+      "name": {
+        "en": "Shree Shiv Chhatrapati Sports Complex, Mhalunge (Balewadi Stadium)",
+        "mr": "श्री शिवछत्रपती क्रीडा संकुल, म्हाळुंगे",
+        "hi": "श्री शिवछत्रपति क्रीड़ा संकुल, म्हालुंगे (बालेवाडी स्टेडियम)"
+      },
+      "aliases": [
+        "Balewadi Stadium",
+        "Sports Complex Mhalunge"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 10
+      },
+      "isEventStop": true,
+      "level": "elevated",
+      "address": "Near Shree Shiv Chhatrapati Sports Complex, Mhalunge-Balewadi [verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Balewadi Stadium",
+            "Mhalunge Sports Complex"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map & research alias",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5805,
+        "lng": 73.763
+      }
+    },
+    {
+      "id": "mitcon-balewadi",
+      "name": {
+        "en": "Mitcon Balewadi",
+        "mr": "मिटकॉन बालेवाडी",
+        "hi": "मिटकॉन बालेवाडी"
+      },
+      "aliases": [
+        "MITCON"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 11
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "MITCON Institute"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.575,
+        "lng": 73.7685
+      }
+    },
+    {
+      "id": "rk-laxman-museum-balewadi",
+      "name": {
+        "en": "R. K. Laxman Museum Balewadi",
+        "mr": "आर. के. लक्ष्मण म्युझियम, बालेवाडी",
+        "hi": "आर. के. लक्ष्मण म्यूजियम, बालेवाडी"
+      },
+      "aliases": [
+        "RK Laxman Museum"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 12
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "R. K. Laxman Museum"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.57,
+        "lng": 73.7735
+      }
+    },
+    {
+      "id": "balewadi-high-street",
+      "name": {
+        "en": "Balewadi High Street",
+        "mr": "बालेवाडी हायस्ट्रीट",
+        "hi": "बालेवाडी हाईस्ट्रीट"
+      },
+      "aliases": [
+        "High Street Balewadi"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 13
+      },
+      "isEventStop": true,
+      "level": "elevated",
+      "address": "Baner-Balewadi High Street Corridor [verify exact street]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Balewadi High Street"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5655,
+        "lng": 73.7785
+      }
+    },
+    {
+      "id": "balewadi-phata",
+      "name": {
+        "en": "Balewadi Phata",
+        "mr": "बालेवाडी फाटा",
+        "hi": "बालेवाडी फाटा"
+      },
+      "aliases": [],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 14
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Balewadi Phata"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5605,
+        "lng": 73.7845
+      }
+    },
+    {
+      "id": "baner-gaon",
+      "name": {
+        "en": "Baner Gaon",
+        "mr": "बाणेर गाव",
+        "hi": "बाणेर गांव"
+      },
+      "aliases": [
+        "Baner"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 15
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Baner Gaon"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5585,
+        "lng": 73.792
+      }
+    },
+    {
+      "id": "baner-pashan-link-road",
+      "name": {
+        "en": "Baner Pashan Link Road",
+        "mr": "बाणेर पाषाण लिंक रोड",
+        "hi": "बाणेर पाषाण लिंक रोड"
+      },
+      "aliases": [
+        "Baner Pashan"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 16
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Baner-Pashan Link Road"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.557,
+        "lng": 73.7995
+      }
+    },
+    {
+      "id": "aundh",
+      "name": {
+        "en": "Aundh",
+        "mr": "औंध",
+        "hi": "औंध"
+      },
+      "aliases": [
+        "Aundh Metro"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 17
+      },
+      "isEventStop": true,
+      "level": "elevated",
+      "address": "Baner Road / Aundh Junction [verify exact street]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Aundh",
+            "Parihar Chowk Road"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.556,
+        "lng": 73.8085
+      }
+    },
+    {
+      "id": "sakalnagar",
+      "name": {
+        "en": "Sakalnagar",
+        "mr": "सकाळनगर",
+        "hi": "सकालनगर"
+      },
+      "aliases": [
+        "Sakal Nagar"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 18
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Sakalnagar"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5545,
+        "lng": 73.8165
+      }
+    },
+    {
+      "id": "sppu",
+      "name": {
+        "en": "Savitribai Phule Pune University",
+        "mr": "सावित्रीबाई फुले पुणे विद्यापीठ",
+        "hi": "सावित्रीबाई फुले पुणे विश्वविद्यालय (SPPU)"
+      },
+      "aliases": [
+        "SPPU",
+        "Pune University",
+        "University Chowk"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 19
+      },
+      "isEventStop": true,
+      "level": "elevated",
+      "address": "Ganeshkhind Road, Savitribai Phule Pune University Gate [verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Pune University Main Gate",
+            "Ganeshkhind Road"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5535,
+        "lng": 73.8255
+      }
+    },
+    {
+      "id": "bhosalenagar-rbi",
+      "name": {
+        "en": "Bhosalenagar - RBI",
+        "mr": "भोसलेनगर - आरबीआय",
+        "hi": "भोसलेनगर - आरबीआई"
+      },
+      "aliases": [
+        "RBI",
+        "Bhosalenagar"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 20
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "RBI Quarters",
+            "Bhosalenagar"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5475,
+        "lng": 73.833
+      }
+    },
+    {
+      "id": "agriculture-college",
+      "name": {
+        "en": "Agriculture College",
+        "mr": "कृषि महाविद्यालय",
+        "hi": "कृषि महाविद्यालय"
+      },
+      "aliases": [
+        "Krishi Mahavidyalaya",
+        "Agri College"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 21
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "College of Agriculture Pune"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5405,
+        "lng": 73.84
+      }
+    },
+    {
+      "id": "shivajinagar-pink",
+      "name": {
+        "en": "Shivajinagar (Line 3)",
+        "mr": "शिवाजीनगर (पिंक लाईन)",
+        "hi": "शिवाजीनगर (पिंक लाइन)"
+      },
+      "aliases": [
+        "Shivajinagar Line 3",
+        "Shivajinagar"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 22
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "District Court"
+        },
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Shivajinagar"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5345,
+        "lng": 73.8465
+      }
+    },
+    {
+      "id": "district-court-line3",
+      "name": {
+        "en": "District Court (Line 3 / Civil Court)",
+        "mr": "जिल्हा न्यायालय, पुणे (पिंक लाईन)",
+        "hi": "जिला न्यायालय, पुणे (पिंक लाइन / सिविल कोर्ट)"
+      },
+      "aliases": [
+        "District Court",
+        "Civil Court",
+        "Civil Court Line 3",
+        "जिल्हा न्यायालय",
+        "दिवाणी न्यायालय"
+      ],
+      "lines": [
+        "Pink"
+      ],
+      "order": {
+        "Pink": 23
+      },
+      "isTerminal": true,
+      "isInterchange": true,
+      "isEventStop": true,
+      "interchangePartnerId": "civil-court",
+      "level": "elevated",
+      "address": "Line 3 Terminal near District Court Interchange, Shivajinagar, Pune 411005",
+      "accessSides": [
+        "Foot overbridge (~150 m) to District Court / Civil Court Interchange"
+      ],
+      "landmarks": [
+        "District and Sessions Court",
+        "Family Court",
+        "Kumbhar Wada"
+      ],
+      "helpPoints": [
+        "Concourse help point [verify exact counter]"
+      ],
+      "customerCare": "1800 270 5501 [verify]",
+      "lifts": [
+        "Stairs, escalators, and lifts available [verify exact count]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Pink",
+          "platform": "[verify]",
+          "towards": "Maan"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "Overbridge to Purple & Aqua Lines / Street Exit [verify]",
+          "landmarks": [
+            "District and Sessions Court",
+            "Civil Court Interchange"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map & Civil Court research",
+        "status": "verified-core"
+      },
+      "coords": {
+        "lat": 18.5312,
+        "lng": 73.8515
+      }
+    },
+    {
+      "id": "pcmc",
+      "name": {
+        "en": "PCMC",
+        "mr": "पिंपरी चिंचवड महानगरपालिका भवन",
+        "hi": "पीसीएमसी (पिंपरी चिंचवड)"
+      },
+      "aliases": [
+        "PCMC Bhavan",
+        "Pimpri Chinchwad"
+      ],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 1
+      },
+      "isTerminal": true,
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "PCMC Bhavan"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.6288,
+        "lng": 73.8012
+      }
+    },
+    {
+      "id": "sant-tukaram-nagar",
+      "name": {
+        "en": "Sant Tukaram Nagar",
+        "mr": "संत तुकाराम नगर",
+        "hi": "संत तुकाराम नगर"
+      },
+      "aliases": [
+        "Vallabh Nagar"
+      ],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 2
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Sant Tukaram Nagar"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.6188,
+        "lng": 73.813
+      }
+    },
+    {
+      "id": "bhosari",
+      "name": {
+        "en": "Bhosari (N.P.)",
+        "mr": "भोसरी (नाशिक फाटा)",
+        "hi": "भोसरी (नाशिक फाटा)"
+      },
+      "aliases": [
+        "Nashik Phata",
+        "Bhosari"
+      ],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 3
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Nashik Phata"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.6095,
+        "lng": 73.8215
+      }
+    },
+    {
+      "id": "kasarwadi",
+      "name": {
+        "en": "Kasarwadi",
+        "mr": "कासारवाडी",
+        "hi": "कासारवाडी"
+      },
+      "aliases": [],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 4
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Kasarwadi"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5985,
+        "lng": 73.8275
+      }
+    },
+    {
+      "id": "phugewadi",
+      "name": {
+        "en": "Phugewadi",
+        "mr": "फुगेवाडी",
+        "hi": "फुगेवाडी"
+      },
+      "aliases": [],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 5
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Phugewadi"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5875,
+        "lng": 73.8325
+      }
+    },
+    {
+      "id": "dapodi",
+      "name": {
+        "en": "Dapodi",
+        "mr": "दापोडी",
+        "hi": "दापोडी"
+      },
+      "aliases": [],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 6
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Dapodi"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5795,
+        "lng": 73.834
+      }
+    },
+    {
+      "id": "bopodi",
+      "name": {
+        "en": "Bopodi",
+        "mr": "बोपोडी",
+        "hi": "बोपोडी"
+      },
+      "aliases": [],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 7
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Bopodi"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5695,
+        "lng": 73.8365
+      }
+    },
+    {
+      "id": "khadki",
+      "name": {
+        "en": "Khadki",
+        "mr": "खडकी",
+        "hi": "खडकी"
+      },
+      "aliases": [
+        "Kirkee"
+      ],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 8
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Khadki"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5615,
+        "lng": 73.8415
+      }
+    },
+    {
+      "id": "range-hills",
+      "name": {
+        "en": "Range Hills",
+        "mr": "रेंज हिल",
+        "hi": "रेंज हिल्स"
+      },
+      "aliases": [],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 9
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Range Hills"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5495,
+        "lng": 73.8455
+      }
+    },
+    {
+      "id": "shivaji-nagar-purple",
+      "name": {
+        "en": "Shivaji Nagar (Purple Line)",
+        "mr": "शिवाजीनगर (पर्पल लाईन)",
+        "hi": "शिवाजीनगर (पर्पल लाइन)"
+      },
+      "aliases": [
+        "Shivaji Nagar",
+        "Shivajinagar Purple"
+      ],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 10
+      },
+      "level": "underground",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Shivajinagar ST Stand / Railway Station"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5328,
+        "lng": 73.8485
+      }
+    },
+    {
+      "id": "civil-court",
+      "name": {
+        "en": "District Court, Pune (Civil Court Interchange)",
+        "mr": "जिल्हा न्यायालय, पुणे (सिव्हिल कोर्ट)",
+        "hi": "जिला न्यायालय, पुणे (सिविल कोर्ट इंटरचेंज)"
+      },
+      "aliases": [
+        "Civil Court",
+        "District Court",
+        "District Court Pune",
+        "दिवाणी न्यायालय",
+        "जिल्हा न्यायालय"
+      ],
+      "lines": [
+        "Purple",
+        "Aqua"
+      ],
+      "order": {
+        "Purple": 11,
+        "Aqua": 9
+      },
+      "isInterchange": true,
+      "isEventStop": true,
+      "interchangePartnerId": "district-court-line3",
+      "level": "underground (Purple) / elevated (Aqua)",
+      "depthMeters": 33.1,
+      "address": "District Court Interchange Metro Station, Nyaymurti Ranade Path, Shivajinagar, Pune 411005",
+      "accessSides": [
+        "Dengle Bridge side",
+        "Kamgar Putala side",
+        "District Court side"
+      ],
+      "landmarks": [
+        "District and Sessions Court",
+        "Family Court",
+        "Kumbhar Wada"
+      ],
+      "helpPoints": [
+        "Concourse ticket gate help point [verify exact counter]"
+      ],
+      "customerCare": "Maha Metro Office: A2, A3 Block, District Court Interchange · Helpline 1800 270 5501 [verify]",
+      "lifts": [
+        "Staircase, escalators, and lifts connect street, concourse, elevated Aqua, and underground Purple levels"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate (Underground)"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC (Underground)"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi (Elevated)"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz (Elevated)"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "Kamgar Putala side [verify exit letter]",
+          "landmarks": [
+            "Kamgar Putala Vasahat"
+          ]
+        },
+        {
+          "id": "[verify]",
+          "label": "Dengle Bridge side [verify exit letter]",
+          "landmarks": [
+            "Dengle Bridge Road"
+          ]
+        },
+        {
+          "id": "[verify]",
+          "label": "District Court side [verify exit letter]",
+          "landmarks": [
+            "District and Sessions Court",
+            "Nyaymurti Ranade Path"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Maha Metro Official Pages & Civil Court Research",
+        "status": "verified-core"
+      },
+      "coords": {
+        "lat": 18.5305,
+        "lng": 73.8528
+      }
+    },
+    {
+      "id": "kasba-peth",
+      "name": {
+        "en": "Kasba Peth",
+        "mr": "कसबा पेठ",
+        "hi": "कसबा पेठ"
+      },
+      "aliases": [
+        "Budhwar Peth"
+      ],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 12
+      },
+      "level": "underground",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Kasba Peth"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.522,
+        "lng": 73.8565
+      }
+    },
+    {
+      "id": "mandai",
+      "name": {
+        "en": "Mandai",
+        "mr": "मंडई",
+        "hi": "मंडई"
+      },
+      "aliases": [
+        "Mahatma Phule Mandai"
+      ],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 13
+      },
+      "level": "underground",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "Swargate"
+        },
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Mahatma Phule Mandai"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5115,
+        "lng": 73.8585
+      }
+    },
+    {
+      "id": "swargate",
+      "name": {
+        "en": "Swargate",
+        "mr": "स्वारगेट",
+        "hi": "स्वारगेट"
+      },
+      "aliases": [
+        "Swargate Terminal"
+      ],
+      "lines": [
+        "Purple"
+      ],
+      "order": {
+        "Purple": 14
+      },
+      "isTerminal": true,
+      "isEventStop": true,
+      "level": "underground",
+      "address": "Swargate Multi-Modal Hub, Swargate, Pune [verify exact gate]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Purple",
+          "platform": "[verify]",
+          "towards": "PCMC"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Swargate Bus Stand",
+            "Jedhe Chowk"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5018,
+        "lng": 73.8636
+      }
+    },
+    {
+      "id": "vanaz",
+      "name": {
+        "en": "Vanaz",
+        "mr": "वनाज",
+        "hi": "वनाज"
+      },
+      "aliases": [
+        "Vanaz Terminal"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 1
+      },
+      "isTerminal": true,
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Vanaz Corner, Kothrud"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5085,
+        "lng": 73.8035
+      }
+    },
+    {
+      "id": "anand-nagar",
+      "name": {
+        "en": "Anand Nagar",
+        "mr": "आनंद नगर",
+        "hi": "आनंद नगर"
+      },
+      "aliases": [],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 2
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Anand Nagar, Paud Road"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.509,
+        "lng": 73.8125
+      }
+    },
+    {
+      "id": "paud-phata",
+      "name": {
+        "en": "Paud Phata",
+        "mr": "पौड फाटा",
+        "hi": "पौड फाटा"
+      },
+      "aliases": [
+        "Ideal Colony"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 3
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Paud Phata"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5095,
+        "lng": 73.8215
+      }
+    },
+    {
+      "id": "sndt-college",
+      "name": {
+        "en": "S.N.D.T. College",
+        "mr": "एस.एन.डी.टी. महाविद्यालय",
+        "hi": "एस.एन.डी.टी. कॉलेज"
+      },
+      "aliases": [
+        "SNDT",
+        "Nal Stop"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 4
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "SNDT Campus, Karve Road"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5105,
+        "lng": 73.8295
+      }
+    },
+    {
+      "id": "garware-college",
+      "name": {
+        "en": "Garware College",
+        "mr": "गरवारे कॉलेज",
+        "hi": "गरवारे कॉलेज"
+      },
+      "aliases": [
+        "Garware"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 5
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Garware College, Karve Road"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5125,
+        "lng": 73.8365
+      }
+    },
+    {
+      "id": "deccan-gymkhana",
+      "name": {
+        "en": "Deccan Gymkhana",
+        "mr": "डेक्कन जिमखाना",
+        "hi": "डेक्कन जिमखाना"
+      },
+      "aliases": [
+        "Deccan"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 6
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Deccan Gymkhana",
+            "JM Road"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5165,
+        "lng": 73.8415
+      }
+    },
+    {
+      "id": "chhatrapati-sambhaji-udyan",
+      "name": {
+        "en": "Chhatrapati Sambhaji Udyan",
+        "mr": "छत्रपती संभाजी उद्यान",
+        "hi": "छत्रपति संभाजी उद्यान"
+      },
+      "aliases": [
+        "Sambhaji Park"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 7
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Sambhaji Park, JM Road"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5205,
+        "lng": 73.8455
+      }
+    },
+    {
+      "id": "pmc",
+      "name": {
+        "en": "PMC",
+        "mr": "पुणे महानगरपालिका",
+        "hi": "पुणे महानगरपालिका (PMC)"
+      },
+      "aliases": [
+        "PMC Bhavan",
+        "Pune Municipal Corporation"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 8
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "PMC Main Building"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5245,
+        "lng": 73.8525
+      }
+    },
+    {
+      "id": "rto-pune",
+      "name": {
+        "en": "R.T.O. Pune",
+        "mr": "आर.टी.ओ. पुणे",
+        "hi": "आर.टी.ओ. पुणे"
+      },
+      "aliases": [
+        "Mangalwar Peth",
+        "RTO Pune"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 10
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Pune RTO Office"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5325,
+        "lng": 73.8645
+      }
+    },
+    {
+      "id": "pune-railway-station",
+      "name": {
+        "en": "Pune Railway Station",
+        "mr": "पुणे रेल्वे स्टेशन",
+        "hi": "पुणे रेलवे स्टेशन"
+      },
+      "aliases": [
+        "Pune Junction",
+        "Railway Station"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 11
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Pune Junction Railway Station"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5288,
+        "lng": 73.8745
+      }
+    },
+    {
+      "id": "ruby-hall-clinic",
+      "name": {
+        "en": "Ruby Hall Clinic",
+        "mr": "रुबी हॉल क्लिनिक",
+        "hi": "रूबी हॉल क्लिनिक"
+      },
+      "aliases": [
+        "Ruby Hall"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 12
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Ruby Hall Clinic Hospital"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5345,
+        "lng": 73.8785
+      }
+    },
+    {
+      "id": "bund-garden",
+      "name": {
+        "en": "Bund Garden",
+        "mr": "बंड गार्डन",
+        "hi": "बंड गार्डन"
+      },
+      "aliases": [],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 13
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Bund Garden"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5395,
+        "lng": 73.8845
+      }
+    },
+    {
+      "id": "yerawada",
+      "name": {
+        "en": "Yerawada",
+        "mr": "येरवडा",
+        "hi": "येरवडा"
+      },
+      "aliases": [
+        "Yerwada"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 14
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Yerawada"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5455,
+        "lng": 73.8925
+      }
+    },
+    {
+      "id": "kalyani-nagar",
+      "name": {
+        "en": "Kalyani Nagar",
+        "mr": "कल्याणी नगर",
+        "hi": "कल्याणी नगर"
+      },
+      "aliases": [],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 15
+      },
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Ramwadi"
+        },
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Kalyani Nagar"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5495,
+        "lng": 73.9015
+      }
+    },
+    {
+      "id": "ramwadi",
+      "name": {
+        "en": "Ramwadi",
+        "mr": "रामवाडी",
+        "hi": "रामवाडी"
+      },
+      "aliases": [
+        "Ramwadi Terminal"
+      ],
+      "lines": [
+        "Aqua"
+      ],
+      "order": {
+        "Aqua": 16
+      },
+      "isTerminal": true,
+      "level": "elevated",
+      "address": "[verify]",
+      "helpPoints": [
+        "[verify]"
+      ],
+      "customerCare": "[verify]",
+      "lifts": [
+        "[verify]"
+      ],
+      "toilets": [
+        "[verify]"
+      ],
+      "platforms": [
+        {
+          "line": "Aqua",
+          "platform": "[verify]",
+          "towards": "Vanaz"
+        }
+      ],
+      "exits": [
+        {
+          "id": "[verify]",
+          "label": "[verify]",
+          "landmarks": [
+            "Ramwadi",
+            "Nagar Road"
+          ]
+        }
+      ],
+      "verified": {
+        "date": "2026-12-02",
+        "source": "Official system map",
+        "status": "partial"
+      },
+      "coords": {
+        "lat": 18.5545,
+        "lng": 73.9125
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "verifiedDate": "2026-12-02",
+  "disclaimer": {
+    "en": "Demo & Safety Notice: Always call 112 first in a real emergency. Nothing is dialled automatically—tap a number to place the call.",
+    "mr": "सुरक्षा सूचना: खऱ्या आपत्कालीन स्थितीत नेहमी आधी ११२ वर कॉल करा. कोणताही कॉल आपोआप लागत नाही—कॉल करण्यासाठी नंबरवर टॅप करा.",
+    "hi": "सुरक्षा सूचना: वास्तविक आपातकाल में हमेशा पहले 112 पर कॉल करें। कोई भी कॉल अपने आप नहीं लगती—कॉल करने के लिए नंबर पर टैप करें।"
+  },
+  "metroButtonsInfo": {
+    "en": "Pune Metro trains, platforms, and lifts have dedicated emergency/talk buttons to alert the train operator or station controller immediately.",
+    "mr": "पुणे मेट्रो गाड्या, फलाट आणि लिफ्टमध्ये चालक किंवा स्टेशन नियंत्रकाला त्वरित कळवण्यासाठी आपत्कालीन बटणे आहेत.",
+    "hi": "पुणे मेट्रो ट्रेनों, प्लेटफॉर्म और लिफ्ट में ट्रेन ऑपरेटर या स्टेशन कंट्रोलर को तुरंत सूचित करने के लिए इमरजेंसी बटन लगे होते हैं।"
+  },
+  "numbers": [
+    {
+      "id": "112",
+      "name": {
+        "en": "National Emergency (Police, Fire, Medical)",
+        "mr": "राष्ट्रीय आपत्कालीन सेवा (पोलीस, अग्निशमन, आरोग्य)",
+        "hi": "राष्ट्रीय आपातकालीन सेवा (पुलिस, अग्निशमन, चिकित्सा)"
+      },
+      "number": "112",
+      "primary": true,
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "108",
+      "name": { "en": "Ambulance (Maharashtra)", "mr": "रुग्णवाहिका (महाराष्ट्र)", "hi": "एम्बुलेंस (महाराष्ट्र)" },
+      "number": "108",
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "100",
+      "name": { "en": "Police", "mr": "पोलीस", "hi": "पुलिस" },
+      "number": "100",
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "101",
+      "name": { "en": "Fire Brigade", "mr": "अग्निशमन दल", "hi": "दमकल" },
+      "number": "101",
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "1091",
+      "name": { "en": "Women's Helpline", "mr": "महिला हेल्पलाइन", "hi": "महिला हेल्पलाइन" },
+      "number": "1091",
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "14567",
+      "name": { "en": "Senior Citizen Helpline", "mr": "ज्येष्ठ नागरिक हेल्पलाइन", "hi": "वरिष्ठ नागरिक हेल्पलाइन" },
+      "number": "14567",
+      "verified": "2026-12-02"
+    },
+    {
+      "id": "metro-control",
+      "name": { "en": "Pune Metro Helpline & Control Room", "mr": "पुणे मेट्रो हेल्पलाइन व नियंत्रण कक्ष", "hi": "पुणे मेट्रो हेल्पलाइन व नियंत्रण कक्ष" },
+      "number": "18002705501",
+      "display": "1800 270 5501 [verify]",
+      "verified": "2026-12-02"
+    }
+  ],
+  "categories": [
+    {
+      "id": "medical_emergency",
+      "label": { "en": "Medical / Chest pain / Fainting", "mr": "वैद्यकीय / छातीत दुखणे / चक्कर", "hi": "चिकित्सा / सीने में दर्द / चक्कर" },
+      "firstAction": "Call 112 now.",
+      "approvedSteps": [
+        "Press the emergency button on the train, platform, or lift to alert station staff immediately.",
+        "Keep the person seated or lying comfortably in a safe area away from platform edges.",
+        "Do not crowd around the person; ask nearby station staff for the station first-aid kit or stretcher."
+      ]
+    },
+    {
+      "id": "safety_harassment",
+      "label": { "en": "Safety / Harassment / Feeling unsafe", "mr": "सुरक्षा / त्रास / असुरक्षित वाटणे", "hi": "सुरक्षा / छेड़छाड़ / असुरक्षित महसूस करना" },
+      "firstAction": "Call 112 or 1091 now.",
+      "approvedSteps": [
+        "Move immediately towards the Station Customer Care desk, security guard, or a well-lit manned platform area.",
+        "Press the platform or coach emergency button to speak directly with metro staff."
+      ]
+    },
+    {
+      "id": "lift_trapped",
+      "label": { "en": "Stuck in lift", "mr": "लिफ्टमध्ये अडकणे", "hi": "लिफ्ट में फंसना" },
+      "firstAction": "Call 112 or Metro Helpline now, and press the lift alarm button.",
+      "approvedSteps": [
+        "Press and hold the alarm / intercom button inside the lift cabin.",
+        "Stay calm; lift cabins remain ventilated while station staff dispatch technicians."
+      ]
+    },
+    {
+      "id": "lost_senior_child",
+      "label": { "en": "Lost senior citizen or child", "mr": "ज्येष्ठ नागरिक किंवा मूल हरवले", "hi": "बुजुर्ग या बच्चा खो गया" },
+      "firstAction": "Call 112 now and alert the nearest station staff.",
+      "approvedSteps": [
+        "Stay near the Station Controller or Customer Care counter so staff can make a station announcement.",
+        "Share the station name, exit side, and last seen platform direction with staff."
+      ]
+    },
+    {
+      "id": "unclear",
+      "label": { "en": "Other / Urgent Help", "mr": "इतर / तातडीची मदत", "hi": "अन्य / तत्काल मदद" },
+      "firstAction": "Call 112 now.",
+      "approvedSteps": [
+        "Alert the nearest station staff or press the emergency button on the platform or train."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "verifiedDate": "2026-12-02",
+  "transfers": [
+    {
+      "id": "fob-line3-interchange",
+      "from": "district-court-line3",
+      "to": "civil-court",
+      "bidirectional": true,
+      "walkMinutes": 4,
+      "distanceMetersReported": "150-200 m [verify]",
+      "ticketNote": {
+        "en": "Check if a separate ticket is required between Line 3 and Purple/Aqua lines. Ask at the ticket counter if unsure.",
+        "mr": "लाईन ३ आणि पर्पल/अ‍ॅक्वा लाईनसाठी वेगळे तिकीट लागते का ते तपासा. खात्री नसल्यास तिकीट खिडकीवर विचारा.",
+        "hi": "जांच लें कि लाइन 3 और पर्पल/एक्वा लाइन के लिए अलग टिकट चाहिए या नहीं। संदेह होने पर टिकट काउंटर पर पूछें।"
+      },
+      "walkSteps": [
+        {
+          "text": {
+            "en": "Exit the Pink Line (Line 3) platform area and follow signs for the Foot Overbridge towards District Court / Civil Court Interchange (~150 m).",
+            "mr": "पिंक लाईन (लाईन ३) फलाट परिसरातून बाहेर पडा आणि जिल्हा न्यायालय / सिव्हिल कोर्ट इंटरचेंजकडे जाणाऱ्या पादचारी पुलाच्या (FOB) खुणा फॉलो करा (~१५० मी).",
+            "hi": "पिंक लाइन (लाइन 3) प्लेटफॉर्म से बाहर निकलें और जिला न्यायालय / सिविल कोर्ट इंटरचेंज की ओर जाने वाले फुट ओवरब्रिज (FOB) के संकेतों का पालन करें (~150 मी)।"
+          },
+          "verified": true
+        },
+        {
+          "text": {
+            "en": "Enter the District Court (Civil Court) Interchange concourse. Use stairs, escalators, or lifts (Purple Line is underground, Aqua Line is elevated). Confirm exact platform number with station staff.",
+            "mr": "जिल्हा न्यायालय (सिव्हिल कोर्ट) इंटरचेंज कॉन्कोर्समध्ये प्रवेश करा. पायऱ्या, एस्केलेटर किंवा लिफ्ट वापरा (पर्पल लाईन भुयारी, अ‍ॅक्वा लाईन उन्नत आहे). अचूक फलाट क्रमांकासाठी स्टेशन कर्मचाऱ्यांना विचारा.",
+            "hi": "जिला न्यायालय (सिविल कोर्ट) इंटरचेंज कॉनकोर्स में प्रवेश करें। सीढ़ियाँ, एस्केलेटर या लिफ्ट का उपयोग करें (पर्पल लाइन भूमिगत, एक्वा लाइन एलिवेटेड है)। सटीक प्लेटफॉर्म नंबर के लिए स्टेशन स्टाफ से पूछें।"
+          },
+          "verified": false
+        }
+      ],
+      "verified": { "date": "2026-12-02", "status": "partial" }
+    },
+    {
+      "id": "civil-court-internal",
+      "from": "civil-court",
+      "to": "civil-court",
+      "betweenLines": ["Purple", "Aqua"],
+      "walkMinutes": 3,
+      "walkSteps": [
+        {
+          "text": {
+            "en": "Inside District Court (Civil Court) Interchange, use the stairs, escalators, or lifts connecting the underground Purple Line and elevated Aqua Line.",
+            "mr": "जिल्हा न्यायालय (सिव्हिल कोर्ट) इंटरचेंजमध्ये, भुयारी पर्पल लाईन आणि उन्नत अ‍ॅक्वा लाईन जोडणाऱ्या पायऱ्या, एस्केलेटर किंवा लिफ्ट वापरा.",
+            "hi": "जिला न्यायालय (सिविल कोर्ट) इंटरचेंज के अंदर, भूमिगत पर्पल लाइन और एलिवेटेड एक्वा लाइन को जोड़ने वाली सीढ़ियों, एस्केलेटर या लिफ्ट का उपयोग करें।"
+          },
+          "verified": true
+        },
+        {
+          "text": {
+            "en": "Check overhead direction boards for your train towards PCMC/Swargate or Vanaz/Ramwadi. If platform number is unclear, ask station staff.",
+            "mr": "पीसीएमसी/स्वारगेट किंवा वनाज/रामवाडी दिशेच्या गाडीसाठी वरील दिशादर्शक फलक पहा. फलाट क्रमांक स्पष्ट नसल्यास स्टेशन कर्मचाऱ्यांना विचारा.",
+            "hi": "पीसीएमसी/स्वारगेट या वनाज/रामवाडी की ओर जाने वाली ट्रेन के लिए ऊपर लगे दिशा बोर्ड देखें। प्लेटफॉर्म नंबर स्पष्ट न हो तो स्टेशन स्टाफ से पूछें।"
+          },
+          "verified": false
+        }
+      ],
+      "verified": { "date": "2026-12-02", "status": "verified-core" }
+    }
+  ]
+}

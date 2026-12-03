@@ -1,0 +1,95 @@
+{
+  "station": "District Court (formerly Civil Court)",
+  "marathi_names": {
+    "map": "जिल्हा न्यायालय, पुणे",
+    "other_source": "दिवाणी न्यायालय"
+  },
+  "lines": [
+    "Purple (Line 1, underground)",
+    "Aqua (Line 2, elevated)",
+    "Pink (Line 3, separate station, ~150 m FOB)"
+  ],
+  "depth_m": 33.1,
+  "level_links": "Stairs, escalators, and lifts connect the underground, concourse, and elevated levels.",
+  "access_sides": ["Dengle Bridge side", "Kamgar Putala side", "District Court side"],
+  "landmarks": ["District and Sessions Court", "Family Court", "Kumbhar Wada"],
+  "zones": [
+    {
+      "id": "street-kamgar-putala",
+      "label": { "en": "Outside: Kamgar Putala side", "mr": "बाहेर: कामगार पुतळा बाजू", "hi": "बाहर: कामगार पुतला की तरफ" },
+      "cues": ["Kamgar Putala", "Kamgar Putala Vasahat"],
+      "next": {
+        "en": "Enter the nearest metro entrance and go to the concourse ticket gates. Ask station staff at the help point if unsure.",
+        "mr": "जवळच्या मेट्रो प्रवेशद्वारातून आत जा आणि कॉन्कोर्स तिकीट गेटकडे जा. खात्री नसल्यास मदत केंद्रावर विचारा.",
+        "hi": "नजदीकी मेट्रो प्रवेश द्वार से अंदर जाएं और कॉनकोर्स टिकट गेट तक जाएं। संदेह हो तो हेल्प पॉइंट पर पूछें।"
+      },
+      "verified": false
+    },
+    {
+      "id": "street-dengle-bridge",
+      "label": { "en": "Outside: Dengle Bridge side", "mr": "बाहेर: डेंगळे पूल बाजू", "hi": "बाहर: डेंगले ब्रिज की तरफ" },
+      "cues": ["Dengle Bridge", "Dengle Bridge Road"],
+      "next": {
+        "en": "Enter via the Dengle Bridge metro entrance towards the ticket gates. Ask station staff for your line.",
+        "mr": "डेंगळे पूल मेट्रो प्रवेशद्वारातून तिकीट गेटकडे जा. तुमच्या लाईनसाठी स्टेशन कर्मचाऱ्यांना विचारा.",
+        "hi": "डेंगले ब्रिज मेट्रो प्रवेश द्वार से टिकट गेट की ओर जाएं। अपनी लाइन के लिए स्टेशन स्टाफ से पूछें।"
+      },
+      "verified": false
+    },
+    {
+      "id": "street-court-side",
+      "label": { "en": "Outside: District Court side", "mr": "बाहेर: जिल्हा न्यायालय बाजू", "hi": "बाहर: जिला न्यायालय की तरफ" },
+      "cues": ["District and Sessions Court", "Family Court", "Nyaymurti Ranade Path"],
+      "next": {
+        "en": "Find the District Court side metro entrance on Nyaymurti Ranade Path and proceed to the ticket gates.",
+        "mr": "न्यायमूर्ती रानडे पथवरील जिल्हा न्यायालय बाजूचे मेट्रो प्रवेशद्वार शोधा आणि तिकीट गेटकडे जा.",
+        "hi": "न्यायमूर्ति रानाडे पथ पर जिला न्यायालय की तरफ मेट्रो प्रवेश द्वार खोजें और टिकट गेट की ओर जाएं।"
+      },
+      "verified": false
+    },
+    {
+      "id": "concourse",
+      "label": { "en": "Inside: Ticket gates & concourse", "mr": "आत: तिकीट गेट व कॉन्कोर्स", "hi": "अंदर: टिकट गेट और कॉनकोर्स" },
+      "cues": ["Ticket gates", "Customer Care", "Help point"],
+      "next": {
+        "en": "Follow signs down for Purple Line (PCMC / Swargate), up for Aqua Line (Vanaz / Ramwadi), or take the Foot Overbridge for Pink Line (Line 3 towards Maan).",
+        "mr": "पर्पल लाईनसाठी (पीसीएमसी/स्वारगेट) खाली जा, अ‍ॅक्वा लाईनसाठी (वनाज/रामवाडी) वर जा, किंवा पिंक लाईनसाठी (माणकडे) पादचारी पूल (FOB) वापरा.",
+        "hi": "पर्पल लाइन (पीसीएमसी/स्वारगेट) के लिए नीचे जाएं, एक्वा लाइन (वनाज/रामवाडी) के लिए ऊपर जाएं, या पिंक लाइन (माण की ओर) के लिए फुट ओवरब्रिज लें।"
+      },
+      "verified": true
+    },
+    {
+      "id": "elevated-aqua",
+      "label": { "en": "Elevated level: Aqua Line", "mr": "उन्नत मजला: अ‍ॅक्वा लाईन", "hi": "एलिवेटेड स्तर: एक्वा लाइन" },
+      "cues": ["Aqua Line", "Ramwadi", "Vanaz"],
+      "next": {
+        "en": "Check overhead boards for Vanaz or Ramwadi direction. For Purple Line, take stairs, escalator, or lift down. Ask station staff for platform numbers.",
+        "mr": "वनाज किंवा रामवाडी दिशेसाठी वरील फलक पहा. पर्पल लाईनसाठी पायऱ्या, एस्केलेटर किंवा लिफ्टने खाली जा. फलाट क्रमांकासाठी कर्मचाऱ्यांना विचारा.",
+        "hi": "वनाज या रामवाडी दिशा के लिए ऊपर लगे बोर्ड देखें। पर्पल लाइन के लिए सीढ़ी, एस्केलेटर या लिफ्ट से नीचे जाएं। प्लेटफॉर्म नंबर के लिए स्टाफ से पूछें।"
+      },
+      "verified": false
+    },
+    {
+      "id": "underground-purple",
+      "label": { "en": "Underground level: Purple Line", "mr": "भुयारी मजला: पर्पल लाईन", "hi": "भूमिगत स्तर: पर्पल लाइन" },
+      "cues": ["Purple Line", "PCMC", "Swargate"],
+      "next": {
+        "en": "Check platform signs for PCMC or Swargate direction. For Aqua Line or Line 3 FOB, go up to the concourse. Ask station staff for platform numbers.",
+        "mr": "पीसीएमसी किंवा स्वारगेट दिशेसाठी फलाट फलक पहा. अ‍ॅक्वा लाईन किंवा लाईन ३ साठी वर कॉन्कोर्सवर जा. फलाट क्रमांकासाठी कर्मचाऱ्यांना विचारा.",
+        "hi": "पीसीएमसी या स्वारगेट दिशा के लिए प्लेटफॉर्म बोर्ड देखें। एक्वा लाइन या लाइन 3 एफओबी के लिए ऊपर कॉनकोर्स में जाएं। प्लेटफॉर्म नंबर के लिए स्टाफ से पूछें।"
+      },
+      "verified": false
+    },
+    {
+      "id": "line3-station",
+      "label": { "en": "Pink Line (Line 3) District Court station", "mr": "पिंक लाईन (लाईन ३) जिल्हा न्यायालय स्टेशन", "hi": "पिंक लाइन (लाइन 3) जिला न्यायालय स्टेशन" },
+      "cues": ["Line 3", "Pink Line", "Maan", "Hinjawadi", "SPPU"],
+      "next": {
+        "en": "Walk the Foot Overbridge (~150 m) to reach the Purple/Aqua Civil Court interchange, or board Line 3 towards Maan / Hinjawadi.",
+        "mr": "पर्पल/अ‍ॅक्वा सिव्हिल कोर्ट इंटरचेंजसाठी पादचारी पुलावरून (~१५० मी) चाला, किंवा माण / हिंजवडीकडे जाणारी लाईन ३ पकडा.",
+        "hi": "पर्पल/एक्वा सिविल कोर्ट इंटरचेंज तक जाने के लिए फुट ओवरब्रिज (~150 मी) पर चलें, या माण / हिंजवडी की ओर जाने वाली लाइन 3 पकड़ें।"
+      },
+      "verified": true
+    }
+  ]
+}
